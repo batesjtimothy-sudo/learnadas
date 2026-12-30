@@ -3,42 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- ============================================================= -->
-<!-- SEO TAGS — replace learnadas.com with your real web address -->
-<!-- and replace the og:image line with a link to a real preview  -->
-<!-- image (1200x630px works best). Everything else is ready.      -->
-<!-- ============================================================= -->
-
-<title>ADAS Repair Process Explained: Scanning, Calibration & OEM Requirements</title>
-<meta name="description" content="A free, plain-language guide to the full ADAS collision repair process — from pre-repair scanning through calibration and safe-to-drive validation. Built for technicians, insurance adjusters, and shop owners, with an OEM position statement database.">
-<link rel="canonical" href="https://learnadas.com/">
-<meta name="robots" content="index, follow">
-
-<!-- Social sharing preview (LinkedIn, Facebook, iMessage, etc.) -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="ADAS Repair Process Explained: Scanning, Calibration & OEM Requirements">
-<meta property="og:description" content="A free, plain-language guide to the full ADAS collision repair process — for technicians, insurance adjusters, and shop owners.">
-<meta property="og:url" content="https://learnadas.com/">
-<meta property="og:image" content="https://learnadas.com/preview.png">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ADAS Repair Process Explained">
-<meta name="twitter:description" content="A free, plain-language guide to the full ADAS collision repair process — for technicians, adjusters, and shop owners.">
-<meta name="twitter:image" content="https://learnadas.com/preview.png">
-
-<!-- Tells Google this is an educational/article resource -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ADAS Learning Hub",
-  "url": "https://learnadas.com/",
-  "description": "A free educational guide to the ADAS collision repair process for technicians, insurance adjusters, and shop owners.",
-  "inLanguage": "en"
-}
-</script>
-<!-- ============================================================= -->
+<title>ADAS Learning Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -973,6 +938,7 @@ footer strong{color:rgba(255,255,255,.85);font-weight:600;}
         <button class="dd-item" onclick="ddGo('glossary')" id="nl-glossary">📖 Glossary</button>
         <button class="dd-item" onclick="ddGo('challenge')" id="nl-challenge">🏆 Challenge</button>
         <button class="dd-item" onclick="ddGo('about')"  >🏢 About Us</button>
+        <button class="dd-item" onclick="ddGo('contact')">✉️ Contact</button>
         <button class="dd-item" onclick="ddGo('sources')">📚 Sources &amp; Citations</button>
       </div>
     </div>
@@ -1886,7 +1852,7 @@ function _showPage(id){
   if(toolsBtn){toolsBtn.classList.toggle('scan-active',id==='tools');}
   var scanPages = ['oem','ips','calibration','glossary'];
   var toolsPages = ['tools'];
-  var morePages = ['about','sources'];
+  var morePages = ['about','contact','sources'];
   var _scanBtnN = document.getElementById('nl-scan-btn');
   var _toolsBtnN = document.getElementById('nl-tools-btn');
   var _moreBtnN = document.getElementById('nl-more-btn');
@@ -2759,7 +2725,7 @@ function submitContact() {
     if (stat) { stat.style.cssText='display:block;background:var(--red-l);border:1px solid #FCA5A5;color:var(--red);padding:10px 14px;border-radius:7px;font-size:13px;margin-top:4px;'; stat.textContent='Please fill in your name, email, and message.'; }
     return;
   }
-  window.location.href='mailto:info@smartexpress.com?subject=ADAS%20Learning%20Hub%20Inquiry&body='+encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nMessage: '+msg);
+  window.location.href='mailto:tim@exponentialgrp.com?subject=ADAS%20Learning%20Hub%20Inquiry&body='+encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nMessage: '+msg);
 }
 
 // ── NAV DROPDOWN SYSTEM ───────────────────────────────────────────────────
@@ -3160,14 +3126,11 @@ function pick(id) {
     <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
       <div>
         <div class="sec-label">Who We Are</div>
-        <h2 style="margin-bottom:16px;">Smart Express ADAS Services</h2>
-        <p style="font-size:14px;color:var(--txt-m);line-height:1.8;margin-bottom:14px;">Smart Express is a specialized ADAS calibration services company operating across multiple states. We place certified ADAS technicians inside independent collision shops — giving shops access to OEM-level calibration capability without the overhead of building it themselves.</p>
-        <p style="font-size:14px;color:var(--txt-m);line-height:1.8;margin-bottom:14px;">This resource was created from what we see every day: technicians, adjusters, and shop owners who want to do the right thing but lack clear, accurate information about what ADAS repair actually requires.</p>
+        <h2 style="margin-bottom:16px;">An Educational Resource</h2>
+        <p style="font-size:14px;color:var(--txt-m);line-height:1.8;margin-bottom:14px;">This is an educational resource for everyone in the collision repair process. It was created from a simple observation: technicians, adjusters, and shop owners who want to do the right thing often lack clear, accurate information about what modern ADAS repair actually requires.</p>
         <p style="font-size:14px;color:var(--txt-m);line-height:1.8;">Everything on this site is grounded in published OEM position statements, industry association declarations, and real-world ADAS calibration practice.</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:14px;">
-        <div class="about-stat-card"><div class="asc-ico">🔧</div><div><div class="asc-title">Embedded Technician Model</div><div class="asc-body">Certified ADAS techs placed inside collision shops — OEM-level calibration without the overhead.</div></div></div>
-        <div class="about-stat-card"><div class="asc-ico">📡</div><div><div class="asc-title">On-Demand Calibration</div><div class="asc-body">Mobile ADAS calibration services across multiple states for shops that need occasional support.</div></div></div>
         <div class="about-stat-card"><div class="asc-ico">🏛️</div><div><div class="asc-title">OEM-Grounded Practice</div><div class="asc-body">Every procedure follows published OEM position statements and manufacturer service information.</div></div></div>
         <div class="about-stat-card"><div class="asc-ico">📚</div><div><div class="asc-title">Free Education Commitment</div><div class="asc-body">This Learning Hub is and will remain free — because accurate information benefits the entire industry.</div></div></div>
       </div>
@@ -3215,17 +3178,9 @@ function pick(id) {
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:13px;">
-        <div style="background:var(--navy);border-radius:var(--r-lg);padding:22px;">
-          <div style="font-size:14px;font-weight:700;color:#fff;margin-bottom:12px;">Smart Express ADAS Services</div>
-          <div style="display:flex;flex-direction:column;gap:10px;font-size:13px;color:rgba(255,255,255,.7);">
-            <div style="display:flex;gap:9px;"><span>🌐</span><span>smartexpress.com</span></div>
-            <div style="display:flex;gap:9px;"><span>📍</span><span>Nationwide service — embedded across the Midwest, Great Plains, Southwest &amp; Southeast</span></div>
-            <div style="display:flex;gap:9px;"><span>🔧</span><span>Embedded ADAS technicians for shops anywhere in the U.S.</span></div>
-          </div>
-        </div>
         <div style="background:var(--green-l);border:1px solid var(--green-m);border-radius:var(--r-lg);padding:18px;">
-          <div style="font-size:13.5px;font-weight:700;color:#064E3B;margin-bottom:7px;">Looking for ADAS calibration services?</div>
-          <div style="font-size:13px;color:var(--green);line-height:1.65;">We partner with independent collision shops to provide on-site certified ADAS technicians, on-demand calibration, and calibration center access across multiple states.</div>
+          <div style="font-size:13.5px;font-weight:700;color:#064E3B;margin-bottom:7px;">Looking for help or more knowledge?</div>
+          <div style="font-size:13px;color:var(--green);line-height:1.65;">Let us know and we will try to connect you with someone — or an organization — that might have the resources or skills to address your issue.</div>
         </div>
         <div style="background:var(--blue-l);border:1px solid var(--blue-m);border-radius:var(--r-lg);padding:18px;">
           <div style="font-size:13.5px;font-weight:700;color:#1E3A8A;margin-bottom:7px;">Found an error on this site?</div>
@@ -3240,8 +3195,9 @@ function pick(id) {
   <strong>ADAS Learning Hub</strong><br>
   An educational resource for the collision repair industry<br>
   <span style="font-size:11px;color:rgba(255,255,255,.35);line-height:1.8;display:block;margin-top:8px;max-width:700px;margin-left:auto;margin-right:auto;">
-    Information provided for educational purposes only. OEM requirements, position statements, and industry standards change frequently — always verify against current OEM service information and published repair procedures before performing any repair. Content does not constitute legal, warranty, or professional repair advice. All OEM position statement summaries reflect publicly available information as of the dates noted; verify currency with the issuing manufacturer. Smart Express ADAS Services is not responsible for decisions made based on information presented here.
+    Information provided for educational purposes only. OEM requirements, position statements, and industry standards change frequently — always verify against current OEM service information and published repair procedures before performing any repair. Content does not constitute legal, warranty, or professional repair advice. All OEM position statement summaries reflect publicly available information as of the dates noted; verify currency with the issuing manufacturer.
   </span>
+  <span style="font-size:11px;color:rgba(255,255,255,.4);display:block;margin-top:14px;">© Copyright 2026 · ADAS Learning Hub</span>
 </footer>
 </body>
 </html>
